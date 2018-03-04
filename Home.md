@@ -1,6 +1,7 @@
 # Welcome to the 2D-Quantum-Free-Particle wiki!
 
-This program is a sandbox development tool for simulating finite-difference methods to solve PDEs
+This program is a sandbox development tool for simulating finite-difference methods to solve PDEs.
+
 In order to generate a virtual space for our Schrodinger model, we must discretize the original PDE to obtain a linear system of equations to solve.
 [[https://github.com/mauckc/2D-Quantum-Free-Particle/blob/master/visualization/figures/img1.png|alt=octocat]]
 
