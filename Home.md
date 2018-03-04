@@ -1,4 +1,3 @@
-
 # Welcome to the 2D-Quantum-Free-Particle wiki!
 
 This program is a sandbox development tool for simulating finite-difference methods to solve PDEs
