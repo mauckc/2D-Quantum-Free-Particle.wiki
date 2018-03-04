@@ -3,7 +3,7 @@
 
 This program is a sandbox development tool for simulating finite-difference methods to solve PDEs
 In order to generate a virtual space for our Schrodinger model, we must discretize the original PDE to obtain a linear system of equations to solve.
-
+[[https://github.com/mauckc/2D-Quantum-Free-Particle/blob/master/visualization/figures/prob2D_15.png|alt=octocat]]
 ## Introduction to PDEs and the Crank-Nicholson method 
 
 In mathematics, a _partial differential equation_ (PDE) is a differential equation that contains unknown multivariable functions and their partial derivatives. PDEs are used to formulate problems involving functions of several variables, and are either solved by hand, or used to create a relevant computer model. This program does just that.
