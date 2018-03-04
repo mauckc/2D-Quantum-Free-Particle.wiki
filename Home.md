@@ -18,19 +18,15 @@ tree.
 The _explicit_ method can be unstable - constraints on our grid
 size. Therefore this program implements the _Crank-Nicholson_ method.
 
-This method has two advantages over the implicit method of integration. 
-* stability
-* improved convergence
-
 The Crank-Nicolson scheme works by evaluating the
 derivatives at V(S, t + ∆t/2).
-The main advantages of this are:
 
-error in the time now (∆t)^2
-no stability constraints
+This method has two advantages over the implicit method of integration. 
+* no stability constraints
+* improved convergence (error in the time now: (∆t)^2)
 
 Crank-Nicolson method is implicit and we will need to use values in the future (t + ∆t)
-to calculate values at (t).
+to calculate values at (t). (switching back and forth as we integrate through time)
 
 # HOW TO MODIFY PROGRAM SPACE AND INITIAL CONDITION
 
