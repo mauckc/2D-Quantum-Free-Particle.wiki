@@ -19,7 +19,7 @@ The _explicit_ method can be unstable - constraints on our grid
 size. Therefore this program implements the _Crank-Nicholson_ method.
 
 This method has two advantages over the implicit method of integration. 
-* Stability
+* stability
 * improved convergence
 
 The Crank-Nicolson scheme works by evaluating the
