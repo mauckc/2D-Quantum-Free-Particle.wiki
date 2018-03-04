@@ -1,4 +1,37 @@
-Welcome to the 2D-Quantum-Free-Particle wiki!
+
+# Welcome to the 2D-Quantum-Free-Particle wiki!
+
+This program is a sandbox development tool for simulating finite-difference methods to solve PDEs
+In order to generate a virtual space for our Schrodinger model, we must discretize the original PDE to obtain a linear system of equations to solve.
+
+## Introduction to PDEs and the Crank-Nicholson method 
+
+In mathematics, a _partial differential equation_ (PDE) is a differential equation that contains unknown multivariable functions and their partial derivatives. PDEs are used to formulate problems involving functions of several variables, and are either solved by hand, or used to create a relevant computer model. This program does just that.
+
+Also in mathematics, _finite-difference methods_ (FDM) are numerical methods for solving differential equations by approximating them with difference equations, in which finite differences approximate the derivatives. FDMs are thus discretization methods.
+
+Deriving _explicit_ finite difference methods from original PDEs 
+The convergence of the method is similar to the binomial
+tree and, in fact, the method can be considered a trinomial
+tree.
+
+The _explicit_ method can be unstable - constraints on our grid
+size. Therefore this program implements the _Crank-Nicholson_ method.
+
+This method has two advantages over the implicit method of integration. 
+* Stability
+* improved convergence
+
+The Crank-Nicolson scheme works by evaluating the
+derivatives at V(S, t + ∆t/2).
+The main advantages of this are:
+
+error in the time now (∆t)^2
+no stability constraints
+
+Crank-Nicolson method is implicit and we will need to use values in the future (t + ∆t)
+to calculate values at (t).
+
 # HOW TO MODIFY PROGRAM SPACE AND INITIAL CONDITION
 
 ## Simulation Structure
