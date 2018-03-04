@@ -2,10 +2,14 @@
 
 This program is a sandbox development tool for simulating finite-difference methods to solve PDEs
 In order to generate a virtual space for our Schrodinger model, we must discretize the original PDE to obtain a linear system of equations to solve.
-[[https://github.com/mauckc/2D-Quantum-Free-Particle/blob/master/visualization/figures/prob2D_15.png|alt=octocat]]
+[[https://github.com/mauckc/2D-Quantum-Free-Particle/blob/master/visualization/figures/img1.png|alt=octocat]]
+
 ## Introduction to PDEs and the Crank-Nicholson method 
 
 In mathematics, a _partial differential equation_ (PDE) is a differential equation that contains unknown multivariable functions and their partial derivatives. PDEs are used to formulate problems involving functions of several variables, and are either solved by hand, or used to create a relevant computer model. This program does just that.
+[[https://github.com/mauckc/2D-Quantum-Free-Particle/blob/master/visualization/figures/TDSE_equation.gif|alt=octocat]]
+
+
 
 Also in mathematics, _finite-difference methods_ (FDM) are numerical methods for solving differential equations by approximating them with difference equations, in which finite differences approximate the derivatives. FDMs are thus discretization methods.
 
@@ -29,6 +33,8 @@ to calculate values at (t). (switching back and forth as we integrate through ti
 
 # HOW TO MODIFY PROGRAM SPACE AND INITIAL CONDITION
 
+[[https://github.com/mauckc/2D-Quantum-Free-Particle/blob/master/visualization/figures/prob2D_15.png|alt=octocat]]
+
 ## Simulation Structure
 
   N - single side length of our N by N array using a standard indexing
@@ -41,6 +47,8 @@ to calculate values at (t). (switching back and forth as we integrate through ti
 ### Initial Wave Function Conditions
 phi - Real Part of the wavefunction 
 chi - Complex Part of the wavefunction
+
+[[https://github.com/mauckc/2D-Quantum-Free-Particle/blob/master/visualization/figures/seq3.gif|alt=octocat]]
 
 ###  PARTIAL DIFFERNTIAL EQUATION EXAMPLE FOR WAVEFUNTION IN ONE DIMENSION (X)
  
