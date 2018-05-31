@@ -58,10 +58,12 @@ chi - Complex Part of the wavefunction
 
 This version implements a "split-step" Crank-Nicolson method We evolve our wave function in the position basis. Then we fourier transform the wavefunction to evolve it in the momentum basis
 
-data schema:
+data schema: 
 
- phi[2][2][N][N]
- chi[2][2][N][N]
+phi and chi represent the position space and momentum space of our particle probability field
+
+ phi[2][2][N][N] //this stores the wavefunction in position
+ chi[2][2][N][N] //this stores the wavefunction in fourier space
 
  first row: [2] - Used for before and after partial differential equation solving step
  second row: [2] - Real and Imaginary parts of each wave function
